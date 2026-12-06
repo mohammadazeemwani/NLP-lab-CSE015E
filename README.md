@@ -1,3 +1,7 @@
+<picture>
+<img width="996" height="101" alt="nlp" src="https://github.com/user-attachments/assets/a0c285c7-d7f1-4115-8eeb-6b00abeb3800" />
+</picture>
+  
 # Framework 
 Each experiment will sound like this: 
 - We will say what concept we will be teaching
