@@ -1,0 +1,15 @@
+[project]
+name = "nlp-lab-CSE015E"
+version = "0.1.0"
+description = "NLP course (CSE015E) lab presentation"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "nltk>=3.10.4",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "spacy>=3.8.18",
+]
+
+[tool.uv]
+cache-dir = "./.uv-cache"
