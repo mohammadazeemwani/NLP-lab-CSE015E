@@ -6,41 +6,44 @@ help:  ## Display this help
 
 ##@ Experiments 
 
-1: ## Tokenizing words and Sentences, Stemming and Lemmatization Using NLTK
+live: ## live.py | this file will be for running programs in live demo
+	@uv run labs/live.py
+
+1: ## tokens.py | Tokenizing words and Sentences, Stemming and Lemmatization Using NLTK
 	@uv run labs/tokens.py
 
-2: ## Stop Word Removal Using NLTK
+2: ## stop.py | Stop Word Removal Using NLTK
 	@uv run labs/stop.py
 
-3: ## Parts of Speech Tagging using NLTK
+3: ## pos.py | Parts of Speech Tagging using NLTK
 	@uv run labs/pos.py
 
-3.2: ## Parts of Speech Tagging using spacy
+3.2: ## pos2.py | # Parts of Speech Tagging using spacy
 	@uv run labs/pos2.py
 
-4: ## Named Entity Recognition
+4: ## ner.py | Named Entity Recognition
 	@uv run labs/ner.py
 
-5: ## Text Modelling Using Bag of Words
-	@uv run labs/exp5.py
+5: ## bow.py | Text Modelling Using Bag of Words
+	@uv run labs/bow.py
 
-6: ## Text Modelling Using TF-ID
-	@uv run labs/exp6.py
+6: ## tfidf.py | Text Modelling Using TF-IDF
+	@uv run labs/tfidf.py
 
-7: ## Building Character N-Gram Model
-	@uv run labs/exp7.py
+7: ## char.py | Building Character N-Gram Model
+	@uv run labs/char.py
 
-8: ## Building Word N-Gram Model
-	@uv run labs/exp8.py
+8: ## word.py | Building Word N-Gram Model
+	@uv run labs/word.py
 
-9: ## Latent Semantic Analysis in Python
-	@uv run labs/exp9.py
+9: ## lsa.py | Latent Semantic Analysis in Python
+	@uv run labs/lsa.py
 
-10: ## Utilizing Consumer Complaints Dataset for Complaint classification using NLP
-	@uv run labs/exp10.py
+10: ## complaints.py | Utilizing Consumer Complaints Dataset for Complaint classification using NLP
+	@uv run labs/complaints.py
 
-11: ## Explore NLP models on Email Spam Detection.
-	@uv run labs/exp11.py
+11: ## spam.py | Explore NLP models on Email Spam Detection.
+	@uv run labs/spam.py
 
-12: ## Explore NLP models on Disaster Tweets.
-	@uv run labs/exp12.py
+12: ## tweets.py | Explore NLP models on Disaster Tweets.
+	@uv run labs/tweets.py

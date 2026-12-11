@@ -13,7 +13,7 @@ Each experiment will sound like this:
 - We will walk them at very high level to what the tools / libraries we will be using. 
   - we will frame what they mean as to what we need for the experiment. 
   - in other words we will give them the most mundane intro to the tools
-- We will write in front of them the commands literally of programs. We will do copy paste from side but we will hand type those. So they really know what we are doing. 
+- We will write in front of them the commands / programs literally. We will do copy paste from side by hand typing those. So they really know what we are doing. 
   - whether it is command / program, it should be concise and simple if anything is not doing something it should not be there. 
   - but whatever we say has to make sense
 - Then we will hit ENTER.

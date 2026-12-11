@@ -3,7 +3,7 @@ from nltk import word_tokenize, pos_tag, ne_chunk
 text = "Sundar Pichai works at Google in California"
 tokens = word_tokenize(text)
 tagged = pos_tag(tokens)
-print(tagged)
+print(*tagged, sep='\n')
 
 tree = ne_chunk(tagged)
 print(tree)
