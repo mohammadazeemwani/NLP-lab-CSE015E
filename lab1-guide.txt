@@ -1,0 +1,39 @@
+    Word Tokenization
+This can be useful when we need quick information about a text corpus.
+
+Unix commands: 
+- tr: used to systematically change particular characters in the input.
+- sort: which sorts input lines in alphabetical order.
+- uniq: which collapses and counts adjacent identical lines.
+
+    to.txt
+
+We can use tr to tokenize the words by changing every sequence of non-alphabetic
+characters to a newline ('A-Za-z' means alphabetic and the -c option complements
+(hence from alphabetic to non-alphabetic), so together this selects every
+non-alphabetic character, which the tr changes into a newline. The -s
+(‘squeeze') option is used to replace the result of multiple consecutive changes
+into a single output, so a series of non-alphabetic characters in a row would
+all be ‘squeezed' into a single newline):
+
+    tr -sc 'A-Za-z' '\n' < to.txt
+
+OUTPUT
+
+Now that there is one word per line, we can sort the lines, and pass them to
+uniq -c which will collapse and count them:
+    tr -sc 'A-Za-z' '\n' < sh.txt | sort | uniq -c
+
+OUTPUT
+
+Alternatively, we can collapse all the upper case to lower case:
+    tr -sc 'A-Za-z' '\n' < sh.txt | tr A-Z a-z | sort | uniq -c
+
+Now we can sort again to find the frequent words. The -n option to sort means to
+sort numerically rather than alphabetically, and the -r option means to sort in
+reverse order (highest-to-lowest):
+    tr -sc 'A-Za-z' '\n' < sh.txt | tr A-Z a-z | sort | uniq -c | sort -n -r
+
+
+Unix tools of this sort can be very handy in building quick word count
+statistics for any corpus in English.
